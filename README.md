@@ -1,14 +1,29 @@
-This assignment was about predictive analytics and the question was given 
-You are asked to use a dataset for the following tasks:
+# Employee Absenteeism – Predictive Analytics
 
-I) Describe the dataset using some charts and statistics. You can choose to use only a subset of the dataset.
+## Overview
+This project applies predictive analytics to model and predict high employee absenteeism using historical attendance data. The objective is to identify employees at risk of excessive absenteeism to support proactive workforce management.
 
-II) Define a suitable business problem for the dataset. Use Issue Trees to write and analyse the problem.
+## Dataset
+The dataset contains employee absence records with demographic, work-related, lifestyle, logistical, and temporal variables. Absenteeism hours are transformed into a binary target representing high absenteeism risk.
 
-III) Formulate a predictive task. 
+## Predictive Task
+- Problem type: Binary classification  
+- Target variable: High absenteeism (1 = High risk, 0 = Normal)
 
-IV) Use a methodology to plan your data mining tasks.
+## Methodology
+The analysis follows a CRISP-DM–aligned workflow including data exploration, preprocessing, feature engineering, model training, and evaluation. Feature selection is guided by an issue tree that links business drivers to measurable variables.
 
-V) Use KNIME or other application (Python, Stata, R) to analyse the dataset and perform the predictive task.
+## Model
+- Algorithm: Logistic Regression  
+- Class imbalance handled using class weighting  
+- Model performance evaluated using accuracy, precision, recall, F1-score, and confusion matrix
 
-VI) Document your work. This includes a GitHub repo with your code and a PDF document. Therefore you will submit a link to your Github repo.
+## Repository Contents
+- `Predictive.ipynb` – Python notebook with full analysis and model implementation  
+- `Absenteeism_Predictive_Documentation_Clean_Aligned.pdf` – Detailed documentation and issue tree analysis  
+
+## Tools
+Python, pandas, scikit-learn, Jupyter Notebook
+
+## Author
+Jonas Mwambula
